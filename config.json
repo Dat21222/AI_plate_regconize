@@ -1,0 +1,7 @@
+{
+    "model_path": "models/plate_yolo.pt",
+    "source_path": "plate_1.jpg",
+    "output_dir": "./out",
+    "device": "cpu",
+    "debug": true
+}

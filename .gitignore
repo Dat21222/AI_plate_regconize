@@ -1,0 +1,12 @@
+# Môi trường ảo
+.venv/
+venv/
+env/
+
+# File rác của Python
+__pycache__/
+*.pyc
+
+# Thư mục chứa ảnh test hoặc kết quả tạm
+temp_uploads/
+out/
